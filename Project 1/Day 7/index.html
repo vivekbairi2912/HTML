@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java script</title>
+</head>
+<body>
+    <pre>
+    <h1>Addition of two numbers</h1>
+        First number
+    <input type="text" name="fnum" id="fnum">
+    second number
+    <input type="text" name="sum" id="sum">
+    <!-- <button onclick="add()">Add</button> -->
+     <button onclick="setTimeout(add, 3000);">Add</button>
+    
+    <p id="result"></p>
+    </pre>
+    
+    <script>
+        function add(){
+            var a=parseInt(document.getElementById("fnum").value)
+
+            var b=parseInt(document.getElementById("sum").value)
+            var c=a+b;
+            document.getElementById("result").innerHTML=" the sum is "+c;
+        } 
+    </script>
+    <h2> Js Timer</h2>
+
+
+</body>
+</html>
