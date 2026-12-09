@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arithmetic Operations</title>
+</head>
+<body>
+  <h2>Arithmetic Operations in JavaScript</h2>
+
+  <label>Enter first number:</label>
+  <input type="number" id="num1"><br><br>
+
+  <label>Enter second number:</label>
+  <input type="number" id="num2"><br><br>
+
+  <button onclick="calculate()">Calculate</button>
+
+  <h3>Results:</h3>
+  <p id="add"></p>
+  <p id="sub"></p>
+  <p id="mul"></p>
+  <p id="div"></p>
+
+  <script>
+    function calculate() {
+      let a = parseFloat(document.getElementById("num1").value);
+      let b = parseFloat(document.getElementById("num2").value);
+
+      document.getElementById("add").innerHTML = "Addition: " + (a + b);
+      document.getElementById("sub").innerHTML = "Subtraction: " + (a - b);
+      document.getElementById("mul").innerHTML = "Multiplication: " + (a * b);
+      
+      if (b !== 0) {
+        document.getElementById("div").innerHTML = "Division: " + (a / b);
+      } else {
+        document.getElementById("div").innerHTML = "Division: Cannot divide by zero";
+      }
+    }
+  </script>
+</body>
+</html>
